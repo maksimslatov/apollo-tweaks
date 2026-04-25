@@ -14,7 +14,8 @@ captures/
 .cxx/
 *.aab
 *.apk
-output-metadata.json
+output-metadata.jso
+*.bak
 
 # IntelliJ
 *.iml
@@ -29,6 +30,7 @@ render.experimental.xml
 
 # Google Services (e.g. APIs or Firebase)
 google-services.json
+.DS_Store
 
 # Android Profiling
 *.hprof
